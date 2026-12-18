@@ -1,3 +1,3 @@
-# shengnanyan.github.io
+# shengnanyan-github.io
 Journalism Portfolio
-shengnan.html
+
